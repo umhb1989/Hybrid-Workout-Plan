@@ -9,3 +9,5 @@ ERIC HYBRID TRAINING PWA
 A file:// URL is NOT an installable PWA; HTTPS or localhost is required for service workers.
 Workout history stays in local browser/app storage, not automatically synced. Use Export backup and Import backup to transfer records.
 Existing data from a previously opened local HTML file will not automatically transfer to the hosted app. Export it first from the old app, then import into this one.
+
+UPDATE: Upload all files to the same GitHub repository, replacing older files. Cache version v2 refreshes installed apps after reconnecting. Workout history remains local; export a backup before updating.
